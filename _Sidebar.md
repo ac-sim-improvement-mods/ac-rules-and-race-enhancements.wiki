@@ -5,6 +5,7 @@
 ## DRS Rules
 
 ## AI
+- [AI](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/AI)
 
 ## Tyres
 

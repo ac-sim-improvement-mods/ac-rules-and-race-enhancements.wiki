@@ -1,5 +1,5 @@
 ## General Information
-- [Installation](https://github.com/WilliamGawlik/Regarded-Recipes/blob/main/bread/weissbrot_verswijver.md) 🥛
+- [Installation](https://github.com/WilliamGawlik/Regarded-Recipes/blob/main/bread/weissbrot_verswijver.md)
 
 
 ## DRS Rules

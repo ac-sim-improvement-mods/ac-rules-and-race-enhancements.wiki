@@ -5,6 +5,8 @@
 
 ## DRS
 - [DRS](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/DRS)
+- [DRS Options](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/DRS)
+- [DRS Debug](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/DRS)
 
 ## AI
 - [AI](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/AI)

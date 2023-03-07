@@ -17,5 +17,6 @@
 - [Strategy](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/Tyres)
 
 ## Events
+- [Red Flag](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/RedFlag)
 - [VSC](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/VSC)
 - [SC](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/SC)

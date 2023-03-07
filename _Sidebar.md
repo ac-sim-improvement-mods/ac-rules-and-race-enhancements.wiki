@@ -27,5 +27,5 @@
 
 ## Penalties
 - [Drive Through](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/Penalties)
-- [Slow Down]https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/Penalties)
-- [Meat Ball]https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/Penalties)
+- [Slow Down](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/Penalties)
+- [Meat Ball](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/Penalties)

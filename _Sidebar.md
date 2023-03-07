@@ -13,7 +13,10 @@
 
 ## Tyres
 - [Tyres](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/Tyres)
+- [Pitstops](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/Tyres)
+- [Strategy](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/Tyres)
 
-## VSC and SC
+## Events
+- [Red Flag](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/Red Flag)
 - [VSC](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/VSC)
 - [SC](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/SC)

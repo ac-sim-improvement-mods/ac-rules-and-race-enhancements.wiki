@@ -52,7 +52,7 @@ Assetto Corsa by default will not fill the AI fuel tank to have enough fuel for 
 This feature will fill up the AI drivers fuel tank with enough fuel to complete each lap of the race, plus some spare fuel as a buffer. If the race requires more fuel than the tank can hold, it will simply fill it to the maximum limit that it can hold. 
 
 #### How does it do this?
-The fuel level estimate is calculate by reading the `KM_PER_LITER' value in the `FUEL_EVAL` section of `fuel_cons.ini` from the car data.
+The fuel level estimate is calculated by reading the `KM_PER_LITER' value in the `FUEL_EVAL` section of `fuel_cons.ini` from the car data.
 
 ```ini
 [FUEL_EVAL]KM_PER_LITER=2.34

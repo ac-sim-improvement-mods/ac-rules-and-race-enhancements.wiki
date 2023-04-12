@@ -9,7 +9,7 @@
 - [AI](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/AI)
 - [Tyres](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/Tyres)
 
-## AI
+## AI Features
 - [Alternate Level](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/AI)
 - [Pitstops](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/AI)
 - [Hybrid System Control](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/AI)

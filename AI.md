@@ -8,9 +8,17 @@ There are a couple ways you can improve your racing experience against AI in Ass
     * Typically open wheeled cars require a lower aggression level.
 * CSP car physics scripts can be used to alter the behavior of AI drivers.
     * Example, a launch control script to get AI off the starting grid quicker.
+* Using the RARE AI features.
+
+## AI Features
 
 ### Alternate AI Strength
 ### Relative AI Scaling
 ### Pit When Tyres Worn
 ### Fill Fuel Tank
+
+```ini
+[FUEL_EVAL]KM_PER_LITER=2.34
+```
+
 ### Dynamic MGU-K Settings

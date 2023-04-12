@@ -2,10 +2,10 @@ If you are running into any issues with RARE, please open the RARE Debug app and
 
 ### Lua Debug
 #### Select the RARE Tab
-![image](https://user-images.githubusercontent.com/30821060/231336247-de19443b-d495-4bac-95d3-dc28d03cdeaf.png)
+![image](https://user-images.githubusercontent.com/30821060/231344291-d34a6487-8c4a-42a1-9540-62d3785e159c.png)
 
-![image](https://user-images.githubusercontent.com/30821060/231336288-a873babd-6207-4507-8f59-202b82980b75.png)
+![image](https://user-images.githubusercontent.com/30821060/231344355-d93e0593-c1ae-401c-9355-1904f980383d.png)
 
 ### RARE Debug
-![image](https://user-images.githubusercontent.com/30821060/231336205-39dcfcd9-7cc6-4c99-84c4-24b6a1f0c712.png)
+![image](https://user-images.githubusercontent.com/30821060/231344400-15b269a9-786c-4a65-bdf6-7572e382383d.png)
 

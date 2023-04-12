@@ -13,6 +13,7 @@ There are 2 ways to check if RARE is running/enabled.
 
 # Feature Config
 In order to experience all of the features that RARE has to offer, there are some additional setup steps that you need to complete.
+See the list below for all features that currently require extra setup steps to be taken.
 
 Click the link for the setup instructions for any of the features you wish to utilize.
 

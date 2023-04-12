@@ -19,7 +19,7 @@ By default, Assetto Corsa's AI Level parameter is very flawed in my opinion. It 
 Alternate AI Strength uses the AI level you set for each car, and uses that number to limit the throttle limit when exiting turns.
 
 #### Why is this better?
-This is significantly better than the default AI Level behavior, because it allows for AI to go full throttle in the straights while still being able to scale the AI's performance up and down.
+This is significantly better than the default AI Level behavior, because it allows for AI to go full throttle on the straights while still being able to scale the AI's performance up and down.
 
 ![image](https://user-images.githubusercontent.com/30821060/231555471-9e65b28e-b60f-44ab-89d4-9a71b1faabc9.png)
 

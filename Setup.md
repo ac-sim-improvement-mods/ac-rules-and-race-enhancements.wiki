@@ -16,5 +16,4 @@ In order to experience all of the features that RARE has to offer, there are som
 
 Click the link for the setup instructions for any of the features you wish to utilize.
 
-* Tyre Compound Restriction
-* Tyre Compound Color Correction
+* [Compound Control](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/Compound-Control)

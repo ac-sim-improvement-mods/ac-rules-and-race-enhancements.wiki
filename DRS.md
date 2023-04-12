@@ -20,7 +20,7 @@ This feature was initially a janky hack that I came up with, but has sense been 
 
 
 **drs_zones.ini Example**
-```
+```ini
 [ZONE_0]
 DETECTION=0.91557
 START=0.95294

@@ -22,3 +22,5 @@ There are a couple ways you can improve your racing experience against AI in Ass
 ```
 
 ### Dynamic MGU-K Settings
+
+![image](https://user-images.githubusercontent.com/30821060/231355712-e298d54c-8002-43e4-accb-ee1b5f3b0056.png)

@@ -2,7 +2,7 @@ Notifications will popup to display various race control messages, such as DRS b
 In the future there will be a lot more notifications for various things, and I am open to suggestions for this.
 
 ### Settings
-There are notification alignment settings that allow you to setup the location of where the notifications popup, the scale, and the time they are on screen. 
+There are notification settings that allow you to setup the location of where the notifications popup, the scale, and the time they are on screen. 
 
 ![image](https://user-images.githubusercontent.com/30821060/231556534-3c92ee78-686f-4182-97cc-7a848ca6a96d.png)
 

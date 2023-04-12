@@ -8,8 +8,6 @@
 - [DRS Beep](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/AI)
 - [AI](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/AI)
 - [Tyres](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/Tyres)
-- [Pitstops](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/Tyres)
-- [Strategy](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/Tyres)
 
 ## AI
 - [Alternate Level](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/AI)

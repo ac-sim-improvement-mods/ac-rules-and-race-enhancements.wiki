@@ -10,7 +10,7 @@ There are a couple ways you can improve your racing experience against AI in Ass
     * Example, a launch control script to get AI off the starting grid quicker.
 
 
-### AI Features
+### RARE AI Features
 * Alternate AI Strength
 * Relative AI Scaling
 * Pit When Tyres Worn

@@ -6,13 +6,15 @@
 ## Features
 - [DRS](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/DRS)
 - [AI](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/AI)
+- [Tyres](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/Tyres)
+- [Pitstops](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/Tyres)
+- [Strategy](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/Tyres)
+
+## AI
 - [Alternate Level](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/AI)
 - [Pitstops](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/AI)
 - [Hybrid System Control](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/AI)
 - [Strategy](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/AI)
-- [Tyres](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/Tyres)
-- [Pitstops](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/Tyres)
-- [Strategy](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/Tyres)
 
 ## Events
 - [Red Flag](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/RedFlag)

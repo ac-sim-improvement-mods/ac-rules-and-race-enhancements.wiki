@@ -8,5 +8,5 @@ This feature replicates the [DRSSound](https://www.racedepartment.com/downloads/
 ![image](https://user-images.githubusercontent.com/30821060/231343745-79a04146-3bba-48c0-a68f-51bb4ac29b18.png)
 
 ### Triggers
-* DRS Beep sound is triggered when DRS is available, and upon crossing the DRS zone start line.
+* DRS Beep sound is triggered upon crossing the DRS zone start line when DRS is available.
 * DRS Flap sound is triggered when DRS is activated.

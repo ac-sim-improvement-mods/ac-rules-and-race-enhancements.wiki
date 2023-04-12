@@ -1,4 +1,3 @@
-# Installation
 To ensure that RARE is installed correctly, use the following guide to assist in the installation process.
 Ensure that you have the proper requirements met before continuing with the installation.
 

@@ -4,6 +4,8 @@ Restrict tyre compound choices, and correct tyre compound colors.
 _Each car requires its own config file_
 
 ### Restrict Tyre Compound
+Restricts driver's compound choices based on the track's allowed compound indexes.
+
 Use track directory name to label the section.  
 Specify allowed compound indexes in the `COMPOUNDS` field.
 

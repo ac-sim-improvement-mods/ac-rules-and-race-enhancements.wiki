@@ -1,6 +1,7 @@
 ## General Information
 - [Installation](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/Installation)
 - [Setup](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/Setup)
+- [Limitations]
 - [Troubleshooting](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/Troubleshooting)
 
 ## Features

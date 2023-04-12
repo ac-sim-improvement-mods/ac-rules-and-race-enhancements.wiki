@@ -5,7 +5,7 @@
 
 ## Features
 - [DRS](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/DRS)
-- [DRS Beep](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/AI)
+- [DRS Beep](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/DRS-Beep)
 - [AI](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/AI)
 - [Tyres](https://github.com/ac-sim-improvement-mods/ac-rules-and-race-enhancements/wiki/Tyres)
 
